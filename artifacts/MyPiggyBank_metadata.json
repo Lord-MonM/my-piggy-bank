@@ -11,6 +11,39 @@
 				"type": "constructor"
 			},
 			{
+				"inputs": [],
+				"name": "account",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "password",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "pin",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "balance",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "lockoutdays",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
 				"inputs": [
 					{
 						"internalType": "string",
@@ -225,18 +258,18 @@
 			"bytecodeHash": "ipfs"
 		},
 		"optimizer": {
-			"enabled": false,
+			"enabled": true,
 			"runs": 200
 		},
 		"remappings": []
 	},
 	"sources": {
 		"MyPiggyBank.sol": {
-			"keccak256": "0x01c48c65985f5852213694d0f4298274f71f0e34a0d941b7b8440f15cae190d2",
+			"keccak256": "0x8c8fe82e97a4277254cd569abb7ac198b42e7e0cb6fa89f5dbfc9e4a3727490e",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://379fa860388dcf16069bf83ed6eb01d531387beb95f5e7570779db4ae717af5f",
-				"dweb:/ipfs/QmeWZyJBi8PFnjNt5hzYP4zJYg7Sdmmnw6o8QS3FSgMGBc"
+				"bzz-raw://4c020ddaa23c80ca5efe485661f90f6011a136cc1941ce51d75a508cdef0dd0a",
+				"dweb:/ipfs/QmPstgKbgr6rc8Foo9BPTAsQimzoat2W8RHpuMtftsN1Lu"
 			]
 		}
 	},

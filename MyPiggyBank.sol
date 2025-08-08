@@ -17,7 +17,7 @@ contract MyPiggyBank{
     }
 
     address private owner;
-    Account private account;
+    Account public  account;
 
 
 
